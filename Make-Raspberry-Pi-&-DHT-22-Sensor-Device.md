@@ -35,4 +35,27 @@ Then add the following lines at the end of the file:
     static routers=***.***.***.***
     static domain_name_servers=***.***.***.***
 
+You might need to reboot your machine to make the change of network setting work:
+
+    sudo reboot
+
+
 Once you successfully connect raspberry pi to internet, we can proceed to update it and install some useful function packages.
+
+### System Update
+Enter the following command to check update list:
+
+    sudo apt-get update
+
+then
+ 
+    sudo apt-get upgrade
+
+We can install some useful packages, for example the wavemon (http://www.raspberrypi-spy.co.uk/2014/10/how-to-use-wavemon-to-monitor-your-wifi-connection/) is a handy tool for monitoring wifi signals, we can install it by the command:
+
+    sudo apt-get install wavemon
+
+And there's some basic settings we have to change, like time zone, SSH allow or not, host name, etc.
+
+    sudo raspi-config
+
