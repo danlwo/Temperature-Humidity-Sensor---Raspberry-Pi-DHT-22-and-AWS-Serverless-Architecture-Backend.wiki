@@ -1,4 +1,5 @@
 # Raspberry Pi 3 Model B V1.2 Settings
+
 ## Install OS
 1. Prepare a micro SD memory card.
 2. Go to https://www.raspberrypi.org/downloads/raspbian/, download RASPBIAN JESSIE LITE.
@@ -55,7 +56,20 @@ We can install some useful packages, for example the wavemon (http://www.raspber
 
     sudo apt-get install wavemon
 
-And there's some basic settings we have to change, like time zone, SSH allow or not, host name, etc.
+And certainly we'd like to install git:
+
+    sudo apt-get install git
+
+There's some basic settings we have to change, like time zone, SSH allow or not, host name, etc. Enter the following command to configure.
 
     sudo raspi-config
 
+## Install DHT22 Driver
+
+    git clone https://github.com/adafruit/Adafruit_Python_DHT.git 
+    cd Adafruit_Python_DHT 
+    sudo apt-get install build-essential python-dev python-openssl 
+    sudo python setup.py install
+
+
+... to be continued.
