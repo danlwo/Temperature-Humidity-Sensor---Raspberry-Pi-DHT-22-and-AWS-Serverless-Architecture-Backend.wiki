@@ -19,7 +19,7 @@ To connect raspberry pi to wifi, we need to edit the setting file:
 
 Add the following lines at the end of the file:
 
-``` network={
-    ssid="yourWifiName"
-    psk="yourWifiPassword"
-}```
+    network={
+        ssid="yourWifiName"
+        psk="yourWifiPassword"
+    }
