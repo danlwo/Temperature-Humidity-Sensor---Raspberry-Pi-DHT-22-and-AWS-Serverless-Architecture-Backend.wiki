@@ -71,5 +71,15 @@ There's some basic settings we have to change, like time zone, SSH allow or not,
     sudo apt-get install build-essential python-dev python-openssl 
     sudo python setup.py install
 
+## Upload Python Script for Sending Readings to API
+
+You can create a folder for the script:
+
+    mkdir fileFolderName
+
+From your local machine (MacOS or Linux):
+
+    scp ~/sensor2api.py pi@***.***.***.***:fileFolderName/
+
 
 ... to be continued.
