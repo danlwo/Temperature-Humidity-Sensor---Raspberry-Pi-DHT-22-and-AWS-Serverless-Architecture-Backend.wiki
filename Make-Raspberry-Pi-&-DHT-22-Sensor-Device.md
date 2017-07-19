@@ -9,7 +9,7 @@
 The default username is "pi" and password is "raspberry", login to the OS and proceed to env. settings.
 
 ### Network Settings
-You can check network status by the command 
+You can check network status by this command:
 > pi@raspberrypi:~ $ ifconfig
 
 111
