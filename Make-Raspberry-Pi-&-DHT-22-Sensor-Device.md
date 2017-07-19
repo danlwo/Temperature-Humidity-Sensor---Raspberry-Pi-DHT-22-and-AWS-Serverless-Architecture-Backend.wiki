@@ -11,10 +11,15 @@ The default username is "pi" and password is "raspberry", login to the OS and pr
 ### Network Settings
 You can check network status by this command:
 
-`ifconfig` 
+```ifconfig```
 
 To connect raspberry pi to wifi, we need to edit the setting file:
 
-`sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
+```sudo nano /etc/wpa_supplicant/wpa_supplicant.conf```
 
 Add the following lines at the end of the file:
+
+``` network={
+    ssid="yourWifiName"
+    psk="yourWifiPassword"
+}```
