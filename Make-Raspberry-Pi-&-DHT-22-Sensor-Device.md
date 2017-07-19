@@ -73,13 +73,31 @@ There's some basic settings we have to change, like time zone, SSH allow or not,
 
 ## Upload Python Script for Sending Readings to API
 
+Please refer here for the example content of the script:
+
+https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/post_JSON.py
+
 You can create a folder for the script:
 
     mkdir fileFolderName
 
-From your local machine (MacOS or Linux):
+Send the script from your local machine (MacOS or Linux) to the folder you created:
 
     scp ~/sensor2api.py pi@***.***.***.***:fileFolderName/
+
+## Set Crontab
+
+Crontab is a tool for automatically executing given commands, we can use it to send sensor reading repeatedly or reboot the system at given time schedule. 
+
+    crontab -e
+
+There're 5 parameter of time settings: minute, hour, day of month (1-31), month (1-12) and day of week (1-7). For example:
+
+    */5 * * * * python /home/pi/sensor/sensor2api.py
+    3 */8 * * * sudo reboot
+
+means automatically run sensor2api.py every 5 mins, and automatically reboot on the 3rd min every 8 hour (08:03, 16:03 and 00:03).
+
 
 
 ... to be continued.
