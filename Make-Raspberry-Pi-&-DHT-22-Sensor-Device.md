@@ -3,3 +3,13 @@
 1. Prepare a micro SD memory card.
 2. Go to https://www.raspberrypi.org/downloads/raspbian/, download RASPBIAN JESSIE LITE.
 3. Install the downloaded RASPBIAN JESSIE LITE image into the micro SD memory card. ApplePi-Baker is recommended. https://www.tweaking4all.com/software/macosx-software/macosx-apple-pi-baker/
+4. Insert the installed micro SD memory card into raspberry pi, plugin the power and you're ready to start the machine. 
+
+## Basic Env. Settings
+The default username is "pi" and password is "raspberry", login to the OS and proceed to env. settings.
+
+### Network Settings
+You can check network status by the command 
+> pi@raspberrypi:~ $ ifconfig
+
+111
