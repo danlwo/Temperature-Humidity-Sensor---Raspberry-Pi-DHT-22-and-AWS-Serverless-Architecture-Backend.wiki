@@ -6,7 +6,11 @@ The system architecture is shown in the figure above. We use Raspberry Pi & DHT2
 
 # AWS API Gateway
 
+to be continued...
+
 # AWS DynamoDB
+
+to be continued...
 
 # AWS Lambda
 
