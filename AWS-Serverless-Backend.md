@@ -1,7 +1,11 @@
 # Introduction
 
-# API Gateway
+# AWS API Gateway
 
-# DynamoDB
+# AWS DynamoDB
 
-# Lambda
+# AWS Lambda
+
+# AWS Redshift
+
+# AWS Quick Sight
