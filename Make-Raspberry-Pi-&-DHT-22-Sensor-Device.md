@@ -77,7 +77,7 @@ Run the following commands step by step:
 
 Please refer here for the example content of the script:
 
-https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/post_JSON.py
+https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/sensor2api.py
 
 You can create a folder for the script:
 
