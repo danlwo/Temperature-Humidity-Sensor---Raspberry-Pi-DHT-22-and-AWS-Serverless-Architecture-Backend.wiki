@@ -18,6 +18,14 @@ to be continued...
 
 # AWS API Gateway
 
+## Create API
+
+Body Mapping Templates:
+
+
+
+## Deploy API & use API
+
 to be continued...
 
 # AWS Lambda
