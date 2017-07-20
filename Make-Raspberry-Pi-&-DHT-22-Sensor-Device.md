@@ -66,6 +66,8 @@ There's some basic settings we have to change, like time zone, SSH allow or not,
 
 ## Install DHT22 Driver
 
+Run the following commands step by step:
+
     git clone https://github.com/adafruit/Adafruit_Python_DHT.git 
     cd Adafruit_Python_DHT 
     sudo apt-get install build-essential python-dev python-openssl 
@@ -98,5 +100,5 @@ For example:
     */5 * * * * python /home/pi/sensor/sensor2api.py
     3 */8 * * * sudo reboot
 
-means automatically run sensor2api.py every 5 mins, and automatically reboot on the 3rd min every 8 hour (08:03, 16:03 and 00:03).
+means automatically run sensor2api.py every 5 mins, and automatically reboot on the 3rd min every 8 hour (08:03, 16:03 & 00:03).
 
