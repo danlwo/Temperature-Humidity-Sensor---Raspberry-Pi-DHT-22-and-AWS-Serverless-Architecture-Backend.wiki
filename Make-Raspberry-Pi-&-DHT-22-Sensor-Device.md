@@ -60,7 +60,7 @@ And certainly we'd like to install git:
 
     sudo apt-get install git
 
-There's some basic settings we have to change, like time zone, SSH allow or not, host name, etc. Enter the following command to configure.
+There's some basic settings we have to change, like password, time zone, SSH allow or not, host name, etc. Enter the following command to configure.
 
     sudo raspi-config
 
