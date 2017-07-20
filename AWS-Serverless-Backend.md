@@ -24,8 +24,8 @@ to be continued...
 
 Lambda is a tool to execute functions, which suits our need for a alarm that warm us when there's reading exceeding expected range.
 
-Create a Lambda function, choose Blank Function. Set a trigger by choosing the DynamoDB table we just created.
+Create a Lambda function, choose Blank Function. Set a trigger by choosing the DynamoDB table we just created, and don't forget to enable it.
 
 ![](https://lh3.googleusercontent.com/HMFaGu7Bd7eiy6We9JtQCufZ8kT5S1aZkdwRXayp5nlLEQQ2sg27Vs2n_3r8PXQ2SgHj5jCmfaeRa9w8ZDW-1sqjGfud_X1PeyMS_YU9y6tXN1FwU79PgUm78quON8JWCm7p2qxQTlPWonl3Lpi4m7_XkavG6gkLa1mmmN8Rxem8Y0fRkyDBEAiRvW3HzmoxsY4ywNle4XL-kwdK6udz4gJk6Xj8bRMmotBmV-aVFktiguFZMDkMQ7IX_GnDkC8x1RLzgRhjt7ErLn_CyYx0H8OflAbR77K6jgwX2GPgi2v04Wz7A7tYBvLS_WqZxYJdwUN_S15qgfAMP9a_y6N5IfhFoeTi8UrmzFlNm8vJF0YDpmeCJUXD5ZfiTZoclxwVM6mb8qtJhrOizWc-HosPq5TPWbTquMZnTMROnu7R4fEWzRnLR0iSDrQ4VKQrex3Vig7PC_ksymEx2dW_kjUPbllH9JGL2OHbZG1PTWqFoB20SRDU3JKt0E9YBJ0l_Re4Qto_eEuYyLxKrV8u33B1yiMYs7P_HpOpZJIQvBxxLkNujhc7dXDJAZ2CUyrnQMaAMladPrbm6R6XBsGQhrL154RFzMwjpSNh5aXfkU9p7qXgTQgthiJQj45N=w967-h594-no)
 
-https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/sensorReadingAlarm
+Now you can write the function you want to run when DynamoDB receives a reading. Here's a example that will send out alert email when there's reading exceeding expected range (python 2.7): https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/sensorReadingAlarm
