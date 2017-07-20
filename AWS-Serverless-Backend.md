@@ -21,7 +21,7 @@ to be continued...
 ## Create API
 
 Body Mapping Templates:
-
+https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/API_Body_Mapping_Templates
 
 
 ## Deploy API & use API
