@@ -10,3 +10,4 @@ The system architecture is shown in the figure above. We use Raspberry Pi & DHT2
 
 # AWS Lambda
 
+https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/sensorReadingAlarm
