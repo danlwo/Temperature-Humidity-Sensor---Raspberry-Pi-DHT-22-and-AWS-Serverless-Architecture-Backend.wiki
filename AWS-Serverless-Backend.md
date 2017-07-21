@@ -43,4 +43,4 @@ Now you can write the function you want to run when DynamoDB receives a reading.
 
 Here's a example that will send out alert email when there's reading exceeding expected range (python 2.7): 
 
-https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/sensorReadingAlarm
+https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-AWS-Serverless-Architecture-Backend/blob/master/sensorReadingAlarm.py
