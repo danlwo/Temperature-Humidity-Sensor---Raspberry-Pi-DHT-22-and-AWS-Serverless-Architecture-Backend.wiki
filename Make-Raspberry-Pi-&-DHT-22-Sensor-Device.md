@@ -12,7 +12,7 @@ The default username is "pi" and password is "raspberry", login to the OS and pr
 ### Network Settings
 You can check network status by this command:
 
-    ifconfig
+    $ ifconfig
 
 To connect raspberry pi to wifi, we need to edit the setting file:
 
@@ -27,7 +27,7 @@ Add the following lines at the end of the file:
 
 If you need to give it a fixed IP (we DON'T suggest you doing so), 
 
-    sudo nano /etc/dhcpcd.conf
+    $ sudo nano /etc/dhcpcd.conf
 
 Then add the following lines at the end of the file:
 
@@ -38,7 +38,7 @@ Then add the following lines at the end of the file:
 
 You might need to reboot your machine to make the change of network setting work:
 
-    sudo reboot
+    $ sudo reboot
 
 
 Once you successfully connect raspberry pi to internet, we can proceed to update it and install some useful function packages.
@@ -46,32 +46,32 @@ Once you successfully connect raspberry pi to internet, we can proceed to update
 ### System Update
 Enter the following command to check update list:
 
-    sudo apt-get update
+    $ sudo apt-get update
 
 then
  
-    sudo apt-get upgrade
+    $ sudo apt-get upgrade
 
 We can install some useful packages, for example the wavemon (http://www.raspberrypi-spy.co.uk/2014/10/how-to-use-wavemon-to-monitor-your-wifi-connection/) is a handy tool for monitoring wifi signals, we can install it by the command:
 
-    sudo apt-get install wavemon
+    $ sudo apt-get install wavemon
 
 And certainly we'd like to install git:
 
-    sudo apt-get install git
+    $ sudo apt-get install git
 
 There's some basic settings we have to change, like password, time zone, SSH allow or not, host name, etc. Enter the following command to configure.
 
-    sudo raspi-config
+    $ sudo raspi-config
 
 ## Install DHT22 Driver
 
 Run the following commands step by step:
 
-    git clone https://github.com/adafruit/Adafruit_Python_DHT.git 
-    cd Adafruit_Python_DHT 
-    sudo apt-get install build-essential python-dev python-openssl 
-    sudo python setup.py install
+    $ git clone https://github.com/adafruit/Adafruit_Python_DHT.git 
+    $ cd Adafruit_Python_DHT 
+    $ sudo apt-get install build-essential python-dev python-openssl 
+    $ sudo python setup.py install
 
 ## Upload Python Script for Sending Readings to API
 
@@ -81,17 +81,17 @@ https://github.com/danlwo/Temperature-Humidity-Sensor---Raspberry-Pi-DHT-22-and-
 
 You can create a folder for the script:
 
-    mkdir fileFolderName
+    $ mkdir fileFolderName
 
 Send the script from your local machine (MacOS or Linux) to the folder you created:
 
-    scp ~/sensor2api.py pi@***.***.***.***:fileFolderName/
+    $ scp ~/sensor2api.py pi@***.***.***.***:fileFolderName/
 
 ## Set Crontab
 
 Crontab is a tool for automatically executing given commands, we can use it to send sensor reading repeatedly or reboot the system at given time schedule. 
 
-    crontab -e
+    $ crontab -e
 
 There're 5 parameter of time settings: minute, hour, day of month (1-31), month (1-12) and day of week (1-7). 
 
